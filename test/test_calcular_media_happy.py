@@ -9,6 +9,32 @@ def test_naoInteiros():
 def test_variasNotas():
     assert calcular_media([9, 10, 10, 5.5, 8, 9, 5.4]) == 8.1
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
 def test_apenasUm():
     assert calcular_media([5]) == 5.0
 
